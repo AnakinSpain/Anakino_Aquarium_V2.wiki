@@ -36,10 +36,10 @@ Estoy desarrollando una placa base PCB donde aparecerán todos los componentes i
 ==== Placa mega-wifi ====
 
 Para eso cuento con una placa la ROBOTDYN MEGA-WIFI. 
-http://www.atorcha.es/lib/exe/fetch.php/anakino_aquarium_v2:life-arduino-mega-and-esp8266-01.jpg?w=400&tok=7b050f
 
-http://www.atorcha.es/lib/exe/fetch.php/anakino_aquarium_v2:life-arduino-mega-and-esp8266-02.jpg?w=400&tok=53c3fd 
+![](http://www.atorcha.es/lib/exe/fetch.php/anakino_aquarium_v2:life-arduino-mega-and-esp8266-01.jpg?w=400&tok=7b050f)
 
+![](http://www.atorcha.es/lib/exe/fetch.php/anakino_aquarium_v2:life-arduino-mega-and-esp8266-02.jpg?w=400&tok=53c3fd )
 
 
 ==== IRF540 ====
