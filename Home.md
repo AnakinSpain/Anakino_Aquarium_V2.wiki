@@ -1,7 +1,8 @@
 ====== Proyecto ======
 
+Consistente en un controlador de acuario tropical con la app BLYNK. 
+
 En esta entrada quiero hacer una pequeña relación de los materiales que hacen falta para montarlo, aunque no está completa.
-Con el controlador Anakin_aquarium_2  podrás controlar el acuario con una Placa Robotdyn.
 
 
 ===== Las opciones son =====
