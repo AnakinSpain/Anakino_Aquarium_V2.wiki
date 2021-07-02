@@ -1,4 +1,4 @@
-* [[Proyecto]]
+* [[Home]]
 
 Consistente en un controlador de acuario tropical con la app BLYNK.
 
