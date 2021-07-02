@@ -1,7 +1,7 @@
 
-* [[Componentes]]
+##  [[Componentes]]
 
-  * Placa robotdyn Mega-wifi
+  * Placa Arduino Mega 
   * IRF540
   * Reles
   * Pantalla oled
