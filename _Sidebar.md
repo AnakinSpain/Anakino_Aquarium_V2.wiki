@@ -10,38 +10,3 @@ Pantalla oled
 DTH22
 Sensores de temperatura
 Varios
-==== Placa mega-wifi ====
-
-Para eso cuento con una placa la ROBOTDYN MEGA-WIFI.
-
-
-
-
-
-==== IRF540 ====
-
-Tengo pensado usarlo para poder dimmear tanto la luz, como quizás los ventiladores que refrigerará el agua.
-
-==== Reles ====
-
-Se utilizan reles de 5v para controlar los diferentes componentes a 220v.
-
-==== Pantalla oled ====
-
-"1.3 inch IIC I2C Serial 128x64 OLED LCD Display White Screen" esta es la descripción de la pantalla oled que he comprado por Ebay.
-
-Al ser conectada por I2C podemos ahorrar pines aunque con esta placa tenemos de sobra.
-
-{{ :anakino_aquarium_v2:oled.jpg?400 |}}
-
-===== DTH22 =====
-
-Sensor de humedad y de temperatura, utilizado para conocer los parámetros de la habitación del acuario.
-
-===== Sensores de temperatura =====
-
-Utilizaremos dos sensores de temperatura sumergibles pensados, uno para controlar la temperatura del agua y para conocer la de la pantalla de iluminación por si fuera necesario controlar un refrigerador de la misma.
-
-==== Componentes electrónicos ====
-
-Resistencias de XX , condensadores de XX, transitores.
